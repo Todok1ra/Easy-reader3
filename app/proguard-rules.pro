@@ -1,0 +1,4 @@
+-dontwarn org.jsoup.**
+-dontwarn javax.annotation.**
+-dontwarn org.jspecify.**
+-keep class org.jsoup.** { *; }
